@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋, I'm Malak Abu Sharar  
+### Front-End Developer (React.js) | Gaza, Palestine  
 
-<!--
-**Malak-abusharar/Malak-abusharar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a front-end developer passionate about turning ideas into smooth and user-friendly web experiences.  
+I believe in clean code, modern design, and continuous learning.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me  
+- 🎓 Software Development student at the Islamic University of Gaza (2020–2025).  
+- 💻 Front-End Developer at **ArteFeat** (React.js + Vite + Tailwind).  
+- 👩‍🏫 React.js Instructor at **Gaza Tech Builders**.  
+- 🤝 Volunteer Mentor at **Gaza Tech Graduation Initiative**.  
+
+---
+
+## 🛠 Tech Stack  
+React.js · JavaScript (ES6+) · Next.js · Vite · Tailwind CSS · Bootstrap · Firebase · HTML · CSS  
+
+---
+
+## 📊 GitHub Stats  
+![Malak's GitHub stats](https://github-readme-stats.vercel.app/api?username=Malak-abusharar&show_icons=true&theme=radical)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Malak-abusharar&layout=compact&theme=radical)
+
+---
+
+## 🚀 Projects  
+- **School Management System** – React.js + Vite + Firebase.  
+- **E-commerce Website** – Responsive shop built with HTML, CSS, JS.  
+- **Movie Website** – Interactive movie browsing with API integration.  
+
+---
+
+## 🌐 Connect with Me  
+[LinkedIn](https://www.linkedin.com/in/malak-abu-sharar)  
+[Instagram](https://www.instagram.com/malak.abusharar?igsh=cjBlZndjOW00YnB5)  
+📧 **Email:** malak.g.abusharar@gmail.com  
