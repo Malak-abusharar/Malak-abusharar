@@ -13,12 +13,14 @@ I’m a front-end developer passionate about building modern, responsive, and us
 
 ---
 
-## 🛠 Tech Stack  
-React.js · JavaScript (ES6+) · Next.js · Vite · Tailwind CSS · Bootstrap · Firebase · HTML · CSS  
+## 🚀 Tech Stack  
+
+<img src="https://skillicons.dev/icons?i=react,js,nextjs,vite,tailwind,bootstrap,firebase,html,css,git,github" />
 
 ---
 
 ## 📊 GitHub Stats  
+
 ![Malak's GitHub stats](https://github-readme-stats.vercel.app/api?username=Malak-abusharar&show_icons=true&theme=radical)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Malak-abusharar&layout=compact&theme=radical)
 
@@ -31,7 +33,9 @@ React.js · JavaScript (ES6+) · Next.js · Vite · Tailwind CSS · Bootstrap ·
 
 ---
 
-## 🌐 Connect with Me  
-[LinkedIn](https://www.linkedin.com/in/malak-abu-sharar)  
-[Instagram](https://www.instagram.com/malak.abusharar?igsh=cjBlZndjOW00YnB5)  
-📧 **Email:** malak.g.abusharar@gmail.com  
+## 📬 Let’s Connect  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malak-abu-sharar)  
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?&logo=instagram&logoColor=white)](https://www.instagram.com/malak.abusharar?igsh=cjBlZndjOW00YnB5)  
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?&logo=whatsapp&logoColor=white)](https://wa.me/972592268525)  
+[![Email](https://img.shields.io/badge/Email-D14836.svg?&logo=gmail&logoColor=white)](mailto:malak.g.abusharar@gmail.com)  
