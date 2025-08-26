@@ -1,13 +1,12 @@
 # Hi 👋, I'm Malak Abu Sharar  
 ### Front-End Developer (React.js) | Gaza, Palestine  
 
-I’m a front-end developer passionate about turning ideas into smooth and user-friendly web experiences.  
-I believe in clean code, modern design, and continuous learning.  
+I’m a front-end developer passionate about building modern, responsive, and user-friendly web applications.  
 
 ---
 
 ## 👩‍💻 About Me  
-- 🎓 Software Development student at the Islamic University of Gaza (2020–2025).  
+- 🎓 **Software Development graduate** from the Islamic University of Gaza (2020–2025).  
 - 💻 Front-End Developer at **ArteFeat** (React.js + Vite + Tailwind).  
 - 👩‍🏫 React.js Instructor at **Gaza Tech Builders**.  
 - 🤝 Volunteer Mentor at **Gaza Tech Graduation Initiative**.  
